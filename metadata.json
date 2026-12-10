@@ -1,0 +1,6 @@
+{
+  "name": "ARCO Coin Winter Edition",
+  "description": "Qishki mavsum uchun yaratilgan ARCO Coin o'yini va maxsus qishki tanga skinlari kolleksiyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
